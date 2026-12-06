@@ -1,0 +1,22 @@
+{
+  "name": "pi-vi-exit",
+  "version": "0.1.0",
+  "description": "Vim-style :q / :wq exit commands for the Pi coding agent",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mimiteto/pi-vi-exit.git"
+  },
+  "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "vim"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
